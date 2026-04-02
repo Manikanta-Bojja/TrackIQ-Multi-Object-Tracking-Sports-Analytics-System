@@ -8,3 +8,6 @@ app.include_router(router)
 @app.get("/")
 def root():
     return {"message": "TrackIQ API Running"}
+
+if __name__ == "__main__":
+    run_pipeline("data/clip.mp4", "data/output/output.mp4")
