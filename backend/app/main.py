@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 from backend.app.api.routes import router
+from ai_engine.pipeline.pipeline import run_pipeline
 
 app = FastAPI(title="TrackIQ API")
 
